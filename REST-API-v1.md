@@ -50,8 +50,48 @@ Response:
 ]
 ```
 
+### Creating jobs
+
+Create a new job:
+
 ```
 POST /api/v1/job
+
+filter	
+input	file:/Users/jelovirt/Work/dita-ot/src/main/docsrc/userguide.ditamap
+output	file:/Volumes/tmp/platform/out/
+params	{}
+transtype	html5
+
+{
+  "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip",
+  "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
+  "transtype": "html5",
+  "params": {},
+  "filter": null
+}
+```
+
+Response:
+
+```
+201 Created
+
+{
+  "id": "0481a970-fb9f-4fd6-870b-4f9bc857993c",
+  "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip",
+  "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
+  "transtype": "html5",
+  "params": {},
+  "filter": null,
+  "status": "queue",
+  "priority": 0,
+  "created": "2018-03-23T10:04:13.263Z"
+}
+```
+
+```
+
 GET /api/v1/job/:id/log
 GET /api/v1/job/:id
 ```
