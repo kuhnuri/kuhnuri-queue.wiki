@@ -19,7 +19,18 @@ Login and register as a worker
 
 ```
 POST /api/v1/login
+```
+#### Parameters
 
+| name | type     | description |
+|------|----------|-------------|
+| `id` | `string` | Worker ID   |
+| `password` | `string` | Worker password that matches the ID  |
+| `uri` | `string` | Worker callback URI that can be used to communicate with a worker |
+
+##### Example
+
+```
 {
   "id": "worker"
   "password": "0925d96f-9f1d-4fbf-888f-16f5616a921b",
@@ -27,7 +38,7 @@ POST /api/v1/login
 }
 ```
 
-Arguments to the registration are worker ID, password that matches that ID, and a callback URI the can be used to to communicate with that worker.
+#### Response
 
 Response when authentication is successful:
 
