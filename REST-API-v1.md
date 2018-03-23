@@ -148,6 +148,8 @@ Response when matching job is available:
 
 ### Submit job results
 
+When submitting job results, the `status` field should be set to either `done` or `error` depending on conversion results.
+
 ```
 PUT /api/v1/work
 
