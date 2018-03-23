@@ -117,6 +117,9 @@ TODO
 ## Workers
 
 ### Request work
+
+Request a job that is available for processing and matches the worker's transtype capabilities:
+ 
 ```
 POST /api/v1/work
 ```
@@ -125,8 +128,8 @@ Response when no matching job is available:
 
 ```
 204 No Content
-
 ```
+
 Response when matching job is available:
 
 ```
