@@ -37,7 +37,7 @@ Response:
 [
   {
     "id": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
-    "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip",
+    "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
     "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
     "transtype": "pdf2",
     "params": {},
@@ -58,9 +58,9 @@ Create a new job:
 POST /api/v1/job
 
 {
-  "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip",
+  "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
   "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
-  "transtype": "html5",
+  "transtype": "pdf2",
   "params": {},
   "filter": null
 }
@@ -72,23 +72,48 @@ Response:
 201 Created
 
 {
-  "id": "0481a970-fb9f-4fd6-870b-4f9bc857993c",
-  "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip",
+  "id": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
+  "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
   "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
-  "transtype": "html5",
+  "transtype": "pdf2",
   "params": {},
-  "filter": null,
   "status": "queue",
   "priority": 0,
-  "created": "2018-03-23T10:04:13.263Z"
+  "created": "2018-03-23T08:58:35.208Z"
+}
+```
+### Get a single job
+
+
+```
+GET /api/v1/job/:id
+```
+
+Response:
+
+```
+200 Ok
+
+{
+  "id": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
+  "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
+  "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
+  "transtype": "pdf2",
+  "params": {},
+  "status": "process",
+  "priority": 0,
+  "created": "2018-03-23T08:58:35.208Z",
+  "processing": "2018-03-23T09:58:38.628Z",
+  "worker": "worker"
 }
 ```
 
+
+```
+GET /api/v1/job/:id/log
 ```
 
-GET /api/v1/job/:id/log
-GET /api/v1/job/:id
-```
+
 
 ## Workers
 
