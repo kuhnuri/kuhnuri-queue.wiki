@@ -11,12 +11,47 @@ YYYY-MM-DDTHH:MM:SSZ
 ```
 ## Authentication
 
-TODO
+### Registration
+
+Login and register as a worker
 
 ```
 POST /api/v1/login
+
+{
+  "id": "worker"
+  "password": "0925d96f-9f1d-4fbf-888f-16f5616a921b",
+  "uri": "https://example.com/worker/"
+}
+```
+
+Arguments to the registration are worker ID, password that matches that ID, and a callback URI the can be used to to communicate with that worker.
+
+Response when authentication is successful:
+
+```
+200 Ok
+X-Auth-Token: 6a9d2f90-e90d-4030-bd20-ed3ca5cf52fc
+```
+
+An authentication token is returned in the header. This authentication token must be added to all subsequent requests to the REST API.
+
+Response when authentication fails:
+
+```
+401 Unauthorized
+```
+
+### Unregister
+
+Unregister as an available worker
+
+```
 POST /api/v1/logout
 ```
+
+Response
+
 ## Jobs
 
 ### Listing jobs
