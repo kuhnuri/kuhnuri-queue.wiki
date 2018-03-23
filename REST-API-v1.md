@@ -21,8 +21,36 @@ POST /api/v1/logout
 
 TODO
 
+### Listing jobs
+
+List all jobs in the queue:
+
 ```
 GET /api/v1/jobs
+```
+
+Response:
+
+```
+200 Ok
+
+[
+  {
+    "id": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
+    "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip",
+    "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
+    "transtype": "pdf2",
+    "params": {},
+    "status": "process",
+    "priority": 0,
+    "created": "2018-03-23T08:58:35.208Z",
+    "processing": "2018-03-23T09:58:38.628Z",
+    "worker": "worker"
+  }
+]
+```
+
+```
 POST /api/v1/job
 GET /api/v1/job/:id/log
 GET /api/v1/job/:id
