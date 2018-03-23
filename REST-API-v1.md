@@ -13,6 +13,30 @@ YYYY-MM-DDTHH:MM:SSZ
 
 TODO
 
+```
+POST /api/v1/login
+POST /api/v1/logout
+```
+## Jobs
+
+TODO
+
+```
+GET /api/v1/jobs
+POST /api/v1/job
+GET /api/v1/job/:id/log
+GET /api/v1/job/:id
+```
+
+## Workers
+
+TODO
+
+```
+POST /api/v1/work
+PUT /api/v1/work
+```
+
 ## Client errors
 
 Sending invalid JSON will result in a `400 Bad Request` response.
