@@ -63,6 +63,8 @@ Unregister as an available worker
 POST /api/v1/logout
 ```
 
+#### Response
+
 Response when unregistration is successful
 
 ```
@@ -79,7 +81,7 @@ List all jobs in the queue:
 GET /api/v1/jobs
 ```
 
-Response:
+#### Response
 
 ```
 200 Ok
@@ -116,7 +118,7 @@ POST /api/v1/job
 }
 ```
 
-Response:
+#### Response
 
 ```
 201 Created
@@ -134,12 +136,11 @@ Response:
 ```
 ### Get a single job
 
-
 ```
 GET /api/v1/job/:id
 ```
 
-Response:
+#### Response
 
 ```
 200 Ok
@@ -175,6 +176,8 @@ Request a job that is available for processing and matches the worker's transtyp
 ```
 POST /api/v1/work
 ```
+
+#### Response
 
 Response when no matching job is available:
 
@@ -224,7 +227,7 @@ PUT /api/v1/work
 }
 ```
 
-Response:
+#### Response
 
 ```
 200 Ok
