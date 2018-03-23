@@ -144,6 +144,7 @@ Response when matching job is available:
   "processing": "2018-03-23T09:58:38.628Z",
   "worker": "worker"
 }
+```
 
 ### Submit job results
 
