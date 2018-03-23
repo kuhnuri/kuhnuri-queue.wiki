@@ -50,7 +50,11 @@ Unregister as an available worker
 POST /api/v1/logout
 ```
 
-Response
+Response when unregistration is successful
+
+```
+200 Ok
+```
 
 ## Jobs
 
