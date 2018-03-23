@@ -11,7 +11,7 @@ YYYY-MM-DDTHH:MM:SSZ
 ```
 ## Authentication
 
-The REST API uses a token based authentication. All requests must contain a HTTP header `X-Auth-Token` that contains a valid authorization token. The only exception to this is the registration end-point.
+The REST API uses a token based authentication. All requests must contain a HTTP header `X-Auth-Token` that contains a valid authorization token. The only exception to this is the [registration end-point](#registration).
 
 ### Registration
 
