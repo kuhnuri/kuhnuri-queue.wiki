@@ -19,8 +19,6 @@ POST /api/v1/logout
 ```
 ## Jobs
 
-TODO
-
 ### Listing jobs
 
 List all jobs in the queue:
@@ -108,12 +106,13 @@ Response:
 }
 ```
 
+### Download job log
 
 ```
 GET /api/v1/job/:id/log
 ```
 
-
+TODO
 
 ## Workers
 
