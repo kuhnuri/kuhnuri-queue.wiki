@@ -108,7 +108,20 @@ Create a new job:
 
 ```
 POST /api/v1/job
+```
 
+#### Parameters
+
+| name | type     | description |
+|------|----------|-------------|
+| `input` | `string` | Input resource URI   |
+| `output` | `string` | Resource URI where results should be stored |
+| `transtype` | `string` | Transtype of the conversion that should be ran |
+| `params` | `object` | Key-value pairs of parameters to be passed to conversion |
+| `filter` | `string` | URI of the filter that should be used |
+
+##### Example
+```
 {
   "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
   "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
