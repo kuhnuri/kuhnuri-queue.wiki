@@ -149,7 +149,7 @@ POST /api/v1/job
 ##### Example
 ```
 {
-  "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
+  "input": "jar:s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
   "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
   "transtype": "pdf2",
   "params": {},
