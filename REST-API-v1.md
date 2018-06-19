@@ -51,7 +51,7 @@ An authentication token is returned in the header. This authentication token mus
 
 Response when authentication fails:
 
-```
+```http
 401 Unauthorized
 ```
 
