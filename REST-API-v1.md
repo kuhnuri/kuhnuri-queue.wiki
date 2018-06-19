@@ -253,7 +253,7 @@ When submitting job results, the `status` field should be set to either `done` o
 PUT /api/v1/work
 
 {
-  "job": {
+  "task": {
     "id": "0c8ca310-0e1f-4ed5-9fbd-7c977d33af03",
     "job": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
     "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
@@ -263,7 +263,8 @@ PUT /api/v1/work
     "status": "process",
     "processing": "2018-03-23T09:58:38.628Z",
     "worker": "worker"
-  }
+  },
+  "log": []
 }
 ```
 
