@@ -190,8 +190,6 @@ POST /api/v1/job
     {
       "id": "cd010166-7b69-4c9a-a3d2-697a7b6ac280_1",
       "job": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
-      "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
-      "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
       "transtype": "pdf2",
       "params": {},
       "status": "queue"
