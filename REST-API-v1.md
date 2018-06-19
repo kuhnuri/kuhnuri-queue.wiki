@@ -142,7 +142,7 @@ POST /api/v1/job
 |------|----------|-------------|
 | `input` | `string` | Input resource URI   |
 | `output` | `string` | Resource URI where results should be stored |
-| `transtype` | `string` | Transtype of the conversion that should be ran |
+| `transtype` | `string[]` | Transtypes of the conversion that should be ran |
 | `params` | `object` | Key-value pairs of parameters to be passed to conversion |
 | `filter` | `string` | URI of the filter that should be used |
 
@@ -151,7 +151,7 @@ POST /api/v1/job
 {
   "input": "jar:s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
   "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
-  "transtype": "pdf2",
+  "transtype": ["pdf2"],
   "params": {},
   "filter": null
 }
@@ -166,7 +166,7 @@ POST /api/v1/job
   "id": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
   "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
   "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
-  "transtype": "pdf2",
+  "transtype": ["pdf2"],
   "params": {},
   "status": "queue",
   "priority": 0,
