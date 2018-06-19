@@ -93,7 +93,7 @@ GET /api/v1/jobs
     "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
     "transtype": [
       {
-        "id": "cd010166-7b69-4c9a-a3d2-697a7b6ac280_1",
+        "id": "0c8ca310-0e1f-4ed5-9fbd-7c977d33af03",
         "job": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
         "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
         "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
@@ -130,7 +130,7 @@ GET /api/v1/job/:id
   "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
   "transtype": [
     {
-      "id": "cd010166-7b69-4c9a-a3d2-697a7b6ac280_1",
+      "id": "0c8ca310-0e1f-4ed5-9fbd-7c977d33af03",
       "job": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
       "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
       "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
@@ -188,7 +188,7 @@ POST /api/v1/job
   "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
   "transtype": [
     {
-      "id": "cd010166-7b69-4c9a-a3d2-697a7b6ac280_1",
+      "id": "0c8ca310-0e1f-4ed5-9fbd-7c977d33af03",
       "job": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
       "transtype": "pdf2",
       "params": {},
@@ -232,16 +232,14 @@ Response when matching job is available:
 
 ```
 200
-
 {
-  "id": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
+  "id": "0c8ca310-0e1f-4ed5-9fbd-7c977d33af03",
+  "job": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
   "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
   "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
   "transtype": "pdf2",
   "params": {},
   "status": "process",
-  "priority": 0,
-  "created": "2018-03-23T08:58:35.208Z",
   "processing": "2018-03-23T09:58:38.628Z",
   "worker": "worker"
 }
@@ -256,14 +254,13 @@ PUT /api/v1/work
 
 {
   "job": {
-    "id": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
+    "id": "0c8ca310-0e1f-4ed5-9fbd-7c977d33af03",
+    "job": "cd010166-7b69-4c9a-a3d2-697a7b6ac280",
     "input": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/src.zip!/start.ditamap",
     "output": "s3://example/b34a487a-b031-4bf0-893d-18bed8c4959b/res.zip",
     "transtype": "pdf2",
     "params": {},
-    "status": "done",
-    "priority": 0,
-    "created": "2018-03-23T08:58:35.208Z",
+    "status": "process",
     "processing": "2018-03-23T09:58:38.628Z",
     "worker": "worker"
   }
