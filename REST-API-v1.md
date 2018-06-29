@@ -13,6 +13,16 @@ YYYY-MM-DDTHH:MM:SSZ
 
 The REST API uses a token based authentication. All requests must contain a HTTP header `X-Auth-Token` that contains a valid authorization token. The only exception to this is the [registration end-point](#registration).
 
+## Parameters
+
+Many API methods take optional parameters. For `GET` requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
+
+```bash
+curl -i "https://example.com/api/v1/jobs?state=done"
+```
+
+For `POST`, `PATCH`, `PUT`, and `DELETE` requests, parameters not included in the URL should be in the body of the request, encoded as JSON with a Content-Type of `application/json`:
+
 ### Registration
 
 Login and register as a worker
