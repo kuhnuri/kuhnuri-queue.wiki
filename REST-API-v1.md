@@ -292,4 +292,16 @@ PUT /api/v1/work
 
 ## Client errors
 
-Sending invalid JSON will result in a `400 Bad Request` response.
+Sending invalid JSON or paremeters will result in a `400 Bad Request` response.
+
+Sending invalid fields will result in a `422 Unprocessable Entity` response.
+
+```http
+422 Unprocessable Entity
+```
+```json
+{
+  "code": "ERR003",
+  "message": "Invalid JSON"
+}
+```
